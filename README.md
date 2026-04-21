@@ -1,4 +1,4 @@
-# WAwesome 🚀 
+# WAwesome 
 
 **WebAssembly to NVIDIA PTX AOT Compiler & Execution Runtime**
 
@@ -8,7 +8,7 @@ While standard Wasm runtimes (like Wasmtime or V8) JIT-compile stack instruction
 
 ---
 
-## 🧠 The Architectural Challenge
+## The Architectural Challenge
 
 Building a compiler backend for a GPU requires solving several fundamental hardware mismatches between WebAssembly and NVIDIA architectures:
 
@@ -18,7 +18,7 @@ Building a compiler backend for a GPU requires solving several fundamental hardw
 
 ---
 
-## ⚙️ Core Components
+## Core Components
 
 WAwesome is built entirely in modern C++17 and is logically separated into three distinct sub-systems:
 
@@ -28,7 +28,7 @@ WAwesome is built entirely in modern C++17 and is logically separated into three
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```text
 WAwesome/
